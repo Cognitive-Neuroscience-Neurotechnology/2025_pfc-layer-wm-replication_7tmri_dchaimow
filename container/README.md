@@ -31,25 +31,62 @@ Two components differ from what the respective `gfae` container used:
   build instead of the NeuroDebian package.
 - AFNI is compiled from source instead of AFNI's precompiled binaries of the same version.
 
-The Python environment of the analysis steps is not part of the container, see `../environment.yml`.
+## Python environment of the analysis steps
 
-## Building on nyx
+The conda environment of the analysis steps (`../environment.yml`, python 3.13.3) is added in a second build
+(`pfc-layer-wm-replication_analysis-env.def`) on top of the image built from `pfc-layer-wm-replication.def`, so that
+all other software stays byte-identical to the image with which the results were produced. It is created at
+`/opt/envs/analysis` from the exact package list of the environment that was used:
+`analysis_env_conda_explicit.txt` (download URLs and md5 checksums of the conda packages, installed without
+dependency solving) and `analysis_env_pip_pins.txt` (pip packages, installed without dependencies). The `%test`
+section checks the environment against both lists.
 
-Without root access, from this directory (the definition file includes the pin files from it):
+The environment that was used had been moved after its creation, so that some of its files referred to its
+previous location; copying it into the container was therefore not an option. The newly created environment
+contains the identical package files, with paths referring to `/opt/envs/analysis`.
+
+A conda-pack archive of the environment in the container, `pfc-layer-wm-replication_analysis-env.tar.gz`, is
+distributed with the container, for a writable copy of the environment outside the container (see the main
+README, "Extending the conda environment"). It was created with
 
 ```bash
-./build.sh pfc-layer-wm-replication.def
+apptainer exec <container_image> <conda-pack> -p /opt/envs/analysis -o pfc-layer-wm-replication_analysis-env.tar.gz --arcroot ""
 ```
 
-`build.sh` runs `apptainer build --fakeroot` (with `APPTAINER_TMPDIR` and `APPTAINER_CACHEDIR` in `~/ptmp/tmp`, which
-needs enough space for the build) and names the image `pfc-layer-wm-replication_<build time>_md5<checksum>.sif`.
+with `conda-pack` installed in a separate environment.
 
-The `%test` section of the definition file (run at the end of the build, or with `apptainer test`) checks the
-versions of the main software and that all programs used by the pipeline are available.
+## Building (tailored to nyx, the HPC cluster of the MPI for Biological Cybernetics)
+
+`build.sh` is tailored to nyx: it builds without root access (`--fakeroot`) and puts the temporary files and the
+cache of the build into `~/ptmp/tmp`, a writable location with enough space. On other systems, these settings may
+need to be adapted (or the image built with `apptainer build` directly).
+
+From the directory containing the files of the respective definition file:
+
+```bash
+./build.sh pfc-layer-wm-replication.def               # base image, includes the pin files from this directory
+./build.sh pfc-layer-wm-replication_analysis-env.def  # needs the base image and the analysis_env_* files
+```
+
+`build.sh` names the image `<definition file name>_<build time>_md5<checksum>.sif`. The base image file name in
+`pfc-layer-wm-replication_analysis-env.def` (`From:`) must be adapted after rebuilding the base image.
+
+The `%test` sections of the definition files check the versions of the main software, that all programs used by the
+pipeline are available, and the packages of the analysis environment. `build.sh` runs them on the finished image
+(`apptainer test <image>`), as tests run during a `--fakeroot` build can fail where the image works.
 
 ## Files
 
-- `pfc-layer-wm-replication.def`: the container definition
+- `pfc-layer-wm-replication.def`: the container definition (all software except the analysis environment)
+- `pfc-layer-wm-replication_analysis-env.def`: adds the analysis environment to the base image
 - `base_env_conda_pins.txt`, `base_env_pip_pins.txt`: pinned packages of the conda base environment, taken from
   the base environment of the `gfae_20240902` container (the dependency closure of ciftify and conda)
+- `analysis_env_conda_explicit.txt`, `analysis_env_pip_pins.txt`: packages of the analysis environment
+- `test_analysis_env.sh`: checks the analysis environment in the container (run by `%test`)
+- `LICENSES.md`: licences of the software in the container (main components, licence texts, source code)
+- `sources.tsv`: source repositories and revisions of FSL (all packages of FSL's conda channel in the image) and of
+  the GPL components AFNI, Connectome Workbench, SPM12 and CAT12
+- `collect_sources.sh <output_dir>`: downloads the source archives listed in `sources.tsv` (for the deposit)
+- `collect_licenses.sh <image> <sources_dir> <output_dir>`: collects the licence texts and lists the licences of all
+  conda and Ubuntu packages in the image (for the deposit)
 - `build.sh`: builds and names the image

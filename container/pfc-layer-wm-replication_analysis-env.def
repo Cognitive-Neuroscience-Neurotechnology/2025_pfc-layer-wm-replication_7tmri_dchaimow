@@ -1,0 +1,41 @@
+# Adds the Python environment of the analysis steps to the container of pfc-layer-wm-replication.def
+# (see README.md).
+#
+# Built on top of the existing image, so that all other software is byte-identical to the image with which the
+# results were produced. The environment (environment.yml) is created at /opt/envs/analysis (CONDA_ENV in
+# pipeline.sh) from the exact package list of the environment that was used: the conda packages from their download
+# URLs with md5 checksums (analysis_env_conda_explicit.txt, no dependency solving), then the pip packages at their
+# versions without dependencies (analysis_env_pip_pins.txt).
+#
+# Build (without root access), from the directory containing the base image and the files below:
+#   ./build.sh pfc-layer-wm-replication_analysis-env.def
+
+Bootstrap: localimage
+# base image built from pfc-layer-wm-replication.def
+From: pfc-layer-wm-replication_20260926T235011Z_md5a9f39131097e5f87a95fdf882425fe77.sif
+
+%labels
+    AnalysisEnv /opt/envs/analysis (python 3.13.3, environment.yml)
+
+%files
+    analysis_env_conda_explicit.txt /opt/container/analysis_env_conda_explicit.txt
+    analysis_env_pip_pins.txt /opt/container/analysis_env_pip_pins.txt
+    test_analysis_env.sh /opt/container/test_analysis_env.sh
+
+%post -c /bin/bash
+    set -euo pipefail
+    # keep the tests of the base image (the %test section of this definition replaces them)
+    cp /.singularity.d/test /opt/container/test_base.sh
+    chmod a+rx /opt/container/test_analysis_env.sh
+    /opt/conda/bin/conda create -y -p /opt/envs/analysis --file /opt/container/analysis_env_conda_explicit.txt
+    /opt/envs/analysis/bin/python -m pip install --no-deps --no-cache-dir \
+        -r /opt/container/analysis_env_pip_pins.txt
+    /opt/conda/bin/conda clean --all --yes
+    rm -rf ~/.cache/pip
+
+%test
+    set -e
+    # tests of the base image
+    /bin/sh /opt/container/test_base.sh
+    # analysis environment (bash script: %test -c /bin/bash is not supported by apptainer 1.3)
+    /bin/bash /opt/container/test_analysis_env.sh

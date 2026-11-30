@@ -110,7 +110,7 @@ for subject in subjects:
         for run_idx in [1, 2]:
             events_stem = os.path.join(
                 study_data_dir, subject, 'func',
-                f'{subject}_task-{run_type}_run-{run_idx}_bold_events')
+                f'{subject}_task-{run_type}_run-{run_idx}_events')
 
             # first check the json file to see if button presses were recorded for this subject
             # the criterion is that the field StimulusPresentation['KeysRecorded'] is True

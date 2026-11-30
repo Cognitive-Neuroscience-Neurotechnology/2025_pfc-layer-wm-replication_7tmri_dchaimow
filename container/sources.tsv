@@ -1,0 +1,122 @@
+component	package	version	git_url	git_rev	note
+FSL 6.0.7.13 (fslconda)	ciftilib	1.6.0	https://github.com/Washington-University/CiftiLib.git	v1.6.0	
+FSL 6.0.7.13 (fslconda)	fsl-add_module	0.5.1	https://git.fmrib.ox.ac.uk/fsl/add_module.git	0.5.1	
+FSL 6.0.7.13 (fslconda)	fsl-armawrap	0.6.0	https://git.fmrib.ox.ac.uk/fsl/armawrap.git	0.6.0	
+FSL 6.0.7.13 (fslconda)	fsl-asl_mfree	v1.0.2	https://github.com/physimals/asl_mfree.git	1abed17bea8fba3d7415eb0833335227019f1c64	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-avwutils	2209.2	https://git.fmrib.ox.ac.uk/fsl/avwutils.git	2209.2	
+FSL 6.0.7.13 (fslconda)	fsl-base	2407.0	https://git.fmrib.ox.ac.uk/fsl/base.git	2407.0	
+FSL 6.0.7.13 (fslconda)	fsl-basil	v4.0.4	https://github.com/physimals/basil.git	v4.0.4	
+FSL 6.0.7.13 (fslconda)	fsl-basisfield	2203.1	https://git.fmrib.ox.ac.uk/fsl/basisfield.git	2203.1	
+FSL 6.0.7.13 (fslconda)	fsl-baycest	2111.0	https://git.fmrib.ox.ac.uk/fsl/baycest.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-bet2	2111.8	https://git.fmrib.ox.ac.uk/fsl/bet2.git	2111.8	
+FSL 6.0.7.13 (fslconda)	fsl-bianca	2209.3	https://git.fmrib.ox.ac.uk/fsl/bianca.git	2209.3	
+FSL 6.0.7.13 (fslconda)	fsl-biancadata	2006.0	https://git.fmrib.ox.ac.uk/fsl/biancadata.git	2006.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-bint	2111.0	https://git.fmrib.ox.ac.uk/fsl/bint.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-cluster	2201.0	https://git.fmrib.ox.ac.uk/fsl/cluster.git	2201.0	
+FSL 6.0.7.13 (fslconda)	fsl-cprob	2111.0	https://git.fmrib.ox.ac.uk/fsl/cprob.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-cudabasisfield-cuda-10.2	1.1.1	https://git.fmrib.ox.ac.uk/fsl/cudabasisfield.git	1.1.1	
+FSL 6.0.7.13 (fslconda)	fsl-cudimot	2006.0	https://git.fmrib.ox.ac.uk/fsl/cudimot.git	2006.0	
+FSL 6.0.7.13 (fslconda)	fsl-data_atlases	2103.0	https://git.fmrib.ox.ac.uk/fsl/data_atlases.git	2103.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_atlases_xtract	1.2.0	https://git.fmrib.ox.ac.uk/fsl/data_atlases_xtract.git	1.2.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_first_models_317_bin	2006.0	https://git.fmrib.ox.ac.uk/fsl/data_first_models_317_bin.git	2006.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_first_models_336_bin	2006.0	https://git.fmrib.ox.ac.uk/fsl/data_first_models_336_bin.git	2006.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_linearmni	1.0.0	https://git.fmrib.ox.ac.uk/fsl/data_linearmni.git	1.0.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_omm	1.0	https://git.fmrib.ox.ac.uk/fsl/oxford-mm-templates.git	1.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_possum	2106.0	https://git.fmrib.ox.ac.uk/fsl/data_possum.git	2106.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-data_standard	2208.0	https://git.fmrib.ox.ac.uk/fsl/data_standard.git	2208.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-deface	1.3.1	https://git.fmrib.ox.ac.uk/fsl/fsl_deface.git	1.3.1	
+FSL 6.0.7.13 (fslconda)	fsl-discreteopt	2008.0	https://github.com/ecr05/MSM_HOCR.git	v3.0FSL	
+FSL 6.0.7.13 (fslconda)	fsl-eddy	2401.2	https://git.fmrib.ox.ac.uk/fsl/eddy.git	2401.2	
+FSL 6.0.7.13 (fslconda)	fsl-eddy-cuda-10.2	2401.2	https://git.fmrib.ox.ac.uk/fsl/eddy.git	2401.2	
+FSL 6.0.7.13 (fslconda)	fsl-eddy_qc	v1.2.3	https://git.fmrib.ox.ac.uk/fsl/eddy_qc.git	v1.2.3	
+FSL 6.0.7.13 (fslconda)	fsl-fabber_core	4.0.11	https://github.com/physimals/fabber_core.git	99c29e6b80d2ebd4a1ac398346a6ee74443e4948	
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_asl	v2.0.8	https://github.com/physimals/fabber_models_asl.git	50f1da10ef175ca86ac096e71fdd8955ed81309a	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_cest	v2.1.6	https://github.com/physimals/fabber_models_cest.git	186ee43ec456c4d86b3b8529a3a09062dc8a9489	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_dce	v2.1.5	https://github.com/physimals/fabber_models_dce.git	0b94c59845375f3f7332cde497d8e621e2b79f50	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_dsc	v2.0.5	https://github.com/physimals/fabber_models_dsc.git	a13ee6e4132c8193897ccc66f0eac3d0c6de16be	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_dualecho	v2.0.4	https://github.com/physimals/fabber_models_dualecho.git	9f48bf2c96019cdb6e9de4e3d687b5773032c180	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_dwi	v2.0.3	https://github.com/physimals/fabber_models_dwi.git	2960347996c211b98d20912ef27892341109b182	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_pet	v1.0.1	https://github.com/physimals/fabber_models_pet.git	107865d97e74e7c366d945f9e9769383e184d8f8	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_qbold	v1.0.2	https://github.com/physimals/fabber_models_qbold.git	495b41e3ec223ecaa68142be28c9703a1260ba70	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fabber_models_t1	v2.0.2	https://github.com/physimals/fabber_models_t1.git	a617675e7a757cd92b847888fd00c6169e6c7556	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-fast4	2111.3	https://git.fmrib.ox.ac.uk/fsl/fast4.git	2111.3	
+FSL 6.0.7.13 (fslconda)	fsl-fastpdlib	2111.1	https://git.fmrib.ox.ac.uk/fsl/fastpdlib.git	2111.1	
+FSL 6.0.7.13 (fslconda)	fsl-fdt	2202.8	https://git.fmrib.ox.ac.uk/fsl/fdt.git	2202.8	
+FSL 6.0.7.13 (fslconda)	fsl-fdt-cuda-10.2	2202.8	https://git.fmrib.ox.ac.uk/fsl/fdt.git	2202.8	
+FSL 6.0.7.13 (fslconda)	fsl-feat5	2201.7	https://git.fmrib.ox.ac.uk/fsl/feat5.git	2201.7	
+FSL 6.0.7.13 (fslconda)	fsl-film	2111.0	https://git.fmrib.ox.ac.uk/fsl/film.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-filmbabe	2111.0	https://git.fmrib.ox.ac.uk/fsl/filmbabe.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-first	2203.1	https://git.fmrib.ox.ac.uk/fsl/first.git	2203.1	
+FSL 6.0.7.13 (fslconda)	fsl-first_lib	2111.0	https://git.fmrib.ox.ac.uk/fsl/first_lib.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-flameo	2111.0	https://git.fmrib.ox.ac.uk/fsl/flameo.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-flirt	2111.2	https://git.fmrib.ox.ac.uk/fsl/flirt.git	2111.2	
+FSL 6.0.7.13 (fslconda)	fsl-fnirt	2203.1	https://git.fmrib.ox.ac.uk/fsl/fnirt.git	2203.1	
+FSL 6.0.7.13 (fslconda)	fsl-fugue	2201.4	https://git.fmrib.ox.ac.uk/fsl/fugue.git	2201.4	
+FSL 6.0.7.13 (fslconda)	fsl-get_standard	0.3.0	https://git.fmrib.ox.ac.uk/fsl/get_standard.git	0.3.0	
+FSL 6.0.7.13 (fslconda)	fsl-giftiio	2111.1	https://git.fmrib.ox.ac.uk/fsl/giftiio.git	2111.1	
+FSL 6.0.7.13 (fslconda)	fsl-gps	2211.1	https://git.fmrib.ox.ac.uk/fsl/gps.git	2211.1	
+FSL 6.0.7.13 (fslconda)	fsl-installer	3.14.0	https://git.fmrib.ox.ac.uk/fsl/conda/installer.git	3.14.0	
+FSL 6.0.7.13 (fslconda)	fsl-lesions	2111.0	https://git.fmrib.ox.ac.uk/fsl/lesions.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-libgdc	2111.0	https://git.fmrib.ox.ac.uk/fsl/libgdc.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-libmeshutils	2111.0	https://git.fmrib.ox.ac.uk/fsl/libmeshutils.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-libvis	2111.0	https://git.fmrib.ox.ac.uk/fsl/libvis.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-mcflirt	2111.0	https://git.fmrib.ox.ac.uk/fsl/mcflirt.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-melodic	2111.3	https://git.fmrib.ox.ac.uk/fsl/melodic.git	2111.3	
+FSL 6.0.7.13 (fslconda)	fsl-meshclass	2111.0	https://git.fmrib.ox.ac.uk/fsl/meshclass.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-misc_c	2111.0	https://git.fmrib.ox.ac.uk/fsl/misc_c.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-misc_scripts	2111.0	https://git.fmrib.ox.ac.uk/fsl/misc_scripts.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-misc_tcl	2406.0	https://git.fmrib.ox.ac.uk/fsl/misc_tcl.git	2406.0	
+FSL 6.0.7.13 (fslconda)	fsl-miscmaths	2203.2	https://git.fmrib.ox.ac.uk/fsl/miscmaths.git	2203.2	
+FSL 6.0.7.13 (fslconda)	fsl-miscvis	2201.1	https://git.fmrib.ox.ac.uk/fsl/miscvis.git	2201.1	
+FSL 6.0.7.13 (fslconda)	fsl-mist	2111.6	https://git.fmrib.ox.ac.uk/fsl/mist.git	2111.6	
+FSL 6.0.7.13 (fslconda)	fsl-mm	2111.0	https://git.fmrib.ox.ac.uk/fsl/mm.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-mmorf-cuda-10.2	v0.3.3	https://git.fmrib.ox.ac.uk/fsl/MMORF.git	v0.3.3	
+FSL 6.0.7.13 (fslconda)	fsl-msm	2008.0	https://github.com/ecr05/MSM_HOCR.git	v3.0FSL	
+FSL 6.0.7.13 (fslconda)	fsl-msmreglib	2008.0	https://github.com/ecr05/MSM_HOCR.git	v3.0FSL	
+FSL 6.0.7.13 (fslconda)	fsl-mvdisc	2111.0	https://git.fmrib.ox.ac.uk/fsl/mvdisc.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-nets	0.8.5	https://git.fmrib.ox.ac.uk/fsl/fslnets.git	0.8.5	
+FSL 6.0.7.13 (fslconda)	fsl-newimage	2203.12	https://git.fmrib.ox.ac.uk/fsl/newimage.git	2203.12	
+FSL 6.0.7.13 (fslconda)	fsl-newmesh	2111.0	https://git.fmrib.ox.ac.uk/fsl/newmesh.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-newnifti	4.1.0	https://git.fmrib.ox.ac.uk/fsl/newnifti.git	4.1.0	
+FSL 6.0.7.13 (fslconda)	fsl-newran	2111.0	https://git.fmrib.ox.ac.uk/fsl/newran.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-oxford_asl	v4.0.29	https://github.com/physimals/oxford_asl.git	09a5cba5ec3ca13a952b020570c15f41c46dd9a7	recipe builds master; commit = last master commit before the package build date
+FSL 6.0.7.13 (fslconda)	fsl-possum	2111.2	https://git.fmrib.ox.ac.uk/fsl/possum.git	2111.2	
+FSL 6.0.7.13 (fslconda)	fsl-ptx2	2111.4	https://git.fmrib.ox.ac.uk/fsl/ptx2.git	2111.4	
+FSL 6.0.7.13 (fslconda)	fsl-ptx2-cuda-10.2	2111.4	https://git.fmrib.ox.ac.uk/fsl/ptx2.git	2111.4	
+FSL 6.0.7.13 (fslconda)	fsl-pyfeeds	0.12.4	https://git.fmrib.ox.ac.uk/fsl/pyfeeds.git	0.12.4	
+FSL 6.0.7.13 (fslconda)	fsl-pyfeeds-tests	2407.0	https://git.fmrib.ox.ac.uk/fsl/pyfeeds-tests.git	2407.0	
+FSL 6.0.7.13 (fslconda)	fsl-pyfix	0.8.1	https://git.fmrib.ox.ac.uk/fsl/pyfix.git	0.8.1	
+FSL 6.0.7.13 (fslconda)	fsl-qboot	2111.0	https://git.fmrib.ox.ac.uk/fsl/qboot.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-randomise	2203.3	https://git.fmrib.ox.ac.uk/fsl/randomise.git	2203.3	
+FSL 6.0.7.13 (fslconda)	fsl-shapemodel	2111.0	https://git.fmrib.ox.ac.uk/fsl/shapemodel.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-siena	2111.1	https://git.fmrib.ox.ac.uk/fsl/siena.git	2111.1	
+FSL 6.0.7.13 (fslconda)	fsl-slicetimer	2111.0	https://git.fmrib.ox.ac.uk/fsl/slicetimer.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-sub	2.8.4	https://git.fmrib.ox.ac.uk/fsl/fsl_sub.git	2.8.4	
+FSL 6.0.7.13 (fslconda)	fsl-sub-plugin-sge	1.5.4	https://git.fmrib.ox.ac.uk/fsl/fsl_sub_plugin_sge.git	1.5.4	
+FSL 6.0.7.13 (fslconda)	fsl-sub-plugin-slurm	1.6.4	https://git.fmrib.ox.ac.uk/fsl/fsl_sub_plugin_slurm.git	1.6.4	
+FSL 6.0.7.13 (fslconda)	fsl-surface	2111.1	https://git.fmrib.ox.ac.uk/fsl/fslsurface.git	2111.1	
+FSL 6.0.7.13 (fslconda)	fsl-susan	2111.0	https://git.fmrib.ox.ac.uk/fsl/susan.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-swe	v1.1.0	https://git.fmrib.ox.ac.uk/fsl/swe.git	v1.1.0	
+FSL 6.0.7.13 (fslconda)	fsl-tbss	2111.1	https://git.fmrib.ox.ac.uk/fsl/tbss.git	2111.1	
+FSL 6.0.7.13 (fslconda)	fsl-tirl	3.6.2	https://git.fmrib.ox.ac.uk/fsl/tirl.git	3.6.2	
+FSL 6.0.7.13 (fslconda)	fsl-topup	2203.5	https://git.fmrib.ox.ac.uk/fsl/topup.git	2203.5	
+FSL 6.0.7.13 (fslconda)	fsl-utils	2203.4	https://git.fmrib.ox.ac.uk/fsl/utils.git	2203.4	
+FSL 6.0.7.13 (fslconda)	fsl-vbm	2006.0	https://git.fmrib.ox.ac.uk/fsl/fslvbm.git	2006.0	
+FSL 6.0.7.13 (fslconda)	fsl-verbena	v4.0.3	https://github.com/physimals/verbena.git	v4.0.3	
+FSL 6.0.7.13 (fslconda)	fsl-vtkio	2111.0	https://git.fmrib.ox.ac.uk/fsl/fslvtkio.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl-warpfns	2203.0	https://git.fmrib.ox.ac.uk/fsl/warpfns.git	2203.0	
+FSL 6.0.7.13 (fslconda)	fsl-wire	1.0.0	https://git.fmrib.ox.ac.uk/fsl/wire.git	1.0.0	
+FSL 6.0.7.13 (fslconda)	fsl-xtract	2.0.5	https://github.com/SPMIC-UoN/xtract.git	2.0.5	
+FSL 6.0.7.13 (fslconda)	fsl-xtract_data	2.1.0	https://github.com/SPMIC-UoN/xtract_data.git	2.1.0	data package: content included unchanged in the image, no source archive
+FSL 6.0.7.13 (fslconda)	fsl-znzlib	2111.0	https://git.fmrib.ox.ac.uk/fsl/znzlib.git	2111.0	
+FSL 6.0.7.13 (fslconda)	fsl_mrs	2.2.0	https://git.fmrib.ox.ac.uk/fsl/fsl_mrs.git	2.2.0	
+FSL 6.0.7.13 (fslconda)	hlsvdpropy	2.0.1	https://github.com/bsoher/hlsvdpropy.git	acf72ea7695d2ae54406d77231ab763cbfea3da6	
+FSL 6.0.7.13 (fslconda)	nidmresults	2.1.0	https://github.com/incf-nidash/nidmresults.git	3d29a1e557b25b21486ccbfd307a1162d2a43948	
+FSL 6.0.7.13 (fslconda)	nidmresults-fsl	2.2.0	https://github.com/incf-nidash/nidmresults-fsl.git	18c07ab33dffeb6c9367c7873d8f6c975d78b717	
+FSL 6.0.7.13 (fslconda)	openslide-python	v1.1.2	https://github.com/openslide/openslide-python.git	v1.1.2	
+AFNI	afni	26.1.02	https://github.com/afni/afni.git	AFNI_26.1.02	
+AFNI	nifti_clib	(AFNI build dependency)	https://github.com/NIFTI-Imaging/nifti_clib.git	8f72d1165aa62320cc6982d6ddd71a7f6b9924c5	
+AFNI	gifti_clib	(AFNI build dependency)	https://github.com/NIFTI-Imaging/gifti_clib.git	d3e873d8539d9b469daf7db04093da1d7e73d4f7	
+Connectome Workbench	workbench	2.0.0	https://github.com/Washington-University/workbench.git	v2.0.0	
+SPM12 (CAT12 standalone)	spm12	r7771	https://github.com/spm/spm12.git	r7771	
+CAT12 (CAT12 standalone)	cat12	12.8.2 (r2166)	https://github.com/ChristianGaser/cat12.git	12.8.2	

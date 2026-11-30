@@ -4,10 +4,12 @@
 # =============================================================================
 
 # Study configuration
-export STUDY_DATA_DIR="/ptmp/dchaimow/data/finn-et-al-2019_replication"
+# location of the BIDS data set (derivatives are written to its derivatives/ folder)
+export STUDY_DATA_DIR="/ptmp/dchaimow/data/pfc-layer-wm-replication_run"
 #export APPTAINER_IMAGE="/home/rglz/containers/gfae_20241105T141406Z_md5644663536cb3beb4d1647aaeee887320_git1f2ca16f8fbe6feedc606b0cfafd467b9b8a550c.sif"
-export APPTAINER_IMAGE="/ptmp/dchaimow/containers/pfc-layer-wm-replication_container/pfc-layer-wm-replication_20260926T235011Z_md5a9f39131097e5f87a95fdf882425fe77.sif"
-export CONDA_ENV="$STUDY_DATA_DIR/env"
+export APPTAINER_IMAGE="/ptmp/dchaimow/containers/pfc-layer-wm-replication_container/pfc-layer-wm-replication_analysis-env_20261128T153546Z_md5fab0cbdce347b49e51107cd30eeff303.sif"
+# conda environment of the analysis steps, included in the container (or a writable copy, see README)
+export CONDA_ENV="/opt/envs/analysis"
 
 # Paths (relative to script directory)
 export LIBRARY_DIR="$(realpath "$(dirname "${BASH_SOURCE[0]}")/fmri_analysis/library")"
@@ -42,9 +44,9 @@ export PATH=$LIBRARY_DIR:$PATH
 # - 13 needs the manually drawn layer ROIs (BIDS derivative dataset derivatives/manual-layer-rois),
 #   drawn on the images exported by 12 (see README)
 # - 22 only uses the raw BIDS behavioral data and has no dependencies
-#JOB00=$(run.sh 00_gl_prepare_resources.sh 1 00:05:00)
-#JOB01=$(run.sh 01_sl_mp2rage_recon-all.sh   8 12:00:00)
-#JOB02=$(run.sh 02_sl_ciftify.sh 8 24:00:00 $JOB00:$JOB01)
+JOB00=$(run.sh 00_gl_prepare_resources.sh 1 00:05:00)
+JOB01=$(run.sh 01_sl_mp2rage_recon-all.sh   8 12:00:00)
+JOB02=$(run.sh 02_sl_ciftify.sh 8 24:00:00 $JOB00:$JOB01)
 JOB03=$(run.sh 03_sl_preprocess_vaso.sh 8 00:30:00)
 JOB04=$(run.sh 04_sl_register.py 4 00:40:00 $JOB01:$JOB03)
 JOB05=$(run.sh 05_sl_generate_ref-anat.py 8 01:00:00 $JOB00:$JOB01:$JOB02:$JOB04)

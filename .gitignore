@@ -30,3 +30,5 @@ results
 *.err
 
 pyscript.m
+# job logs (created by run.sh)
+logs/
