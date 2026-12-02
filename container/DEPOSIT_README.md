@@ -2,7 +2,7 @@
 
 This record contains the Apptainer (Singularity) container image with all software used for the analyses of
 
-> Denis Chaimow, Jonas Karolis Degutis, Daniel Haenelt, Robert Trampel, Nikolaus Weiskopf, Romy Lorenz ([YEAR]). Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. *Imaging Neuroscience*. https://doi.org/[PAPER DOI]
+> Denis Chaimow, Jonas Karolis Degutis, Daniel Haenelt, Robert Trampel, Nikolaus Weiskopf, Romy Lorenz. Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. *Imaging Neuroscience* (in press).
 
 a replication of Finn et al. (2019, *Nature Neuroscience*, https://doi.org/10.1038/s41593-019-0487-z),
 together with the source code and licence texts of the included software.
