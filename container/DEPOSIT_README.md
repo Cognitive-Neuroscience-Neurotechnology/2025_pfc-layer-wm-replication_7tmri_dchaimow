@@ -4,14 +4,11 @@ This record contains the Apptainer (Singularity) container image with all softwa
 
 > Denis Chaimow, Jonas Karolis Degutis, Daniel Haenelt, Robert Trampel, Nikolaus Weiskopf, Romy Lorenz ([YEAR]). Re-evaluating Laminar Specificity of Working Memory in Human Prefrontal Cortex. *Imaging Neuroscience*. https://doi.org/[PAPER DOI]
 
-a replication (7T VASO) of
-
-> Finn, E. S., Huber, L., Jangraw, D. C., Molfese, P. J., & Bandettini, P. A. (2019). Layer-dependent activity in human prefrontal cortex during working memory. *Nature Neuroscience*, 22(10), 1687–1695. https://doi.org/10.1038/s41593-019-0487-z
-
+a replication of Finn et al. (2019, *Nature Neuroscience*, https://doi.org/10.1038/s41593-019-0487-z),
 together with the source code and licence texts of the included software.
 
 - Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow (archived version: https://doi.org/10.5281/zenodo.24756112)
-- Data (BIDS): OpenNeuro ds009142, https://openneuro.org/datasets/ds009142, https://doi.org/10.18112/openneuro.ds009142.v1.0.0
+- Data (BIDS): OpenNeuro ds009142, https://doi.org/10.18112/openneuro.ds009142.v1.0.0
 
 **Licence: the container bundles third-party software under various licences. Because of the licences of FSL and
 MSM, it may be used for non-commercial research purposes only.** See `LICENSES.md` before use.
