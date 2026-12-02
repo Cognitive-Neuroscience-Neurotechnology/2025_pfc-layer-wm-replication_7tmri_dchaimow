@@ -46,7 +46,7 @@ previous location; copying it into the container was therefore not an option. Th
 contains the identical package files, with paths referring to `/opt/envs/analysis`.
 
 A conda-pack archive of the environment in the container, `pfc-layer-wm-replication_analysis-env.tar.gz`, is
-distributed with the container, for a writable copy of the environment outside the container (see the main
+distributed with the container (https://doi.org/10.5281/zenodo.24755840), for a writable copy of the environment outside the container (see the main
 README, "Extending the conda environment"). It was created with
 
 ```bash

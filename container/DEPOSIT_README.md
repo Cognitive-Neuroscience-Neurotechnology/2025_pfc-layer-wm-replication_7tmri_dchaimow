@@ -10,8 +10,8 @@ a replication (7T VASO) of
 
 together with the source code and licence texts of the included software.
 
-- Analysis code: [CODE REPOSITORY URL] (archived version: https://doi.org/[CODE DOI])
-- Data (BIDS): OpenNeuro [ACCESSION], https://openneuro.org/datasets/[ACCESSION], https://doi.org/[DATA DOI]
+- Analysis code: https://github.com/Cognitive-Neuroscience-Neurotechnology/2025_pfc-layer-wm-replication_7tmri_dchaimow (archived version: https://doi.org/10.5281/zenodo.24756112)
+- Data (BIDS): OpenNeuro ds009142, https://openneuro.org/datasets/ds009142, https://doi.org/10.18112/openneuro.ds009142.v1.0.0
 
 **Licence: the container bundles third-party software under various licences. Because of the licences of FSL and
 MSM, it may be used for non-commercial research purposes only.** See `LICENSES.md` before use.
