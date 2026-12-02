@@ -72,3 +72,7 @@ Save the drawn layer ROIs as `derivatives/roi/sub-XX/roi_layers_manual.nii` and 
 Result values are written to text files in `derivatives/results/`, figures to `derivatives/figures/`.
 
 ![Processing pipeline](pipeline.svg "Visualization of the entire processing pipeline")
+
+## License
+
+The code in this repository, including the submodules `fmri_analysis` and `vdfs`, is licensed under the MIT License (see `LICENSE`). The software included in the container is subject to its own licences, see `container/LICENSES.md`.
